@@ -1,0 +1,19 @@
+.simple-alchemy .window-content { display: flex; flex-direction: column; gap: 8px; overflow: hidden; }
+.simple-alchemy [hidden] { display: none !important; }
+.simple-alchemy .sa-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.simple-alchemy .sa-top label { display: flex; gap: 6px; align-items: center; }
+.simple-alchemy .sa-top select { width: auto; }
+.simple-alchemy .sa-top input[type="search"] { flex: 1 1 200px; }
+.simple-alchemy .sa-list { flex: 1; overflow-y: auto; }
+.simple-alchemy .sa-recipe { display: flex; gap: 12px; padding: 8px 4px; border-bottom: 1px solid rgb(128 128 128 / 35%); }
+.simple-alchemy .sa-body { flex: 1; min-width: 0; }
+.simple-alchemy .sa-name { font-weight: bold; }
+.simple-alchemy .sa-facts, .simple-alchemy .sa-why { font-size: 0.85em; opacity: 0.8; }
+.simple-alchemy .sa-parts { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; font-size: 0.9em; }
+.simple-alchemy .sa-parts span { padding: 0 6px; border: 1px solid rgb(128 128 128 / 50%); border-radius: 4px; }
+.simple-alchemy .sa-parts .sa-have::before { content: "\2713\a0"; }
+.simple-alchemy .sa-parts .sa-lack { opacity: 0.65; border-style: dashed; }
+.simple-alchemy .sa-do { flex: 0 0 150px; display: flex; flex-direction: column; gap: 4px; }
+.simple-alchemy .sa-do button, .simple-alchemy .sa-do select { width: 100%; }
+.simple-alchemy .sa-about { margin-top: 6px; padding-left: 8px; border-left: 2px solid rgb(128 128 128 / 50%); }
+.simple-alchemy .sa-cooking button { width: auto; display: inline-block; }

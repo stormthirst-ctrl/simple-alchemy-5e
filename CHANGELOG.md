@@ -1,0 +1,11 @@
+# Changelog
+
+## 1.0.0
+
+- First release.
+- An alchemy window listing what a character can brew from their inventory, with search and a "can be brewed now" filter.
+- 46 built-in recipes that use Simple Harvest 5e parts and make potions from the dnd5e compendium.
+- Tool and skill proficiencies, brewing time, gold, catalysts and an optional tool check.
+- NPC brewers who can help the party.
+- Optional brewing on the world clock.
+- Import, template and export of recipes as JSON.

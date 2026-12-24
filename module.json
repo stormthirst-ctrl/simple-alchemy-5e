@@ -1,0 +1,19 @@
+{
+  "id": "simple-alchemy-5e",
+  "title": "Simple Alchemy 5e",
+  "description": "Players brew potions from the ingredients in their inventory. Uses tool proficiencies, brewing time and gold, and makes ready-to-drink items. Add your own recipes from a JSON file. Free, no dependencies.",
+  "version": "1.0.0",
+  "authors": [{ "name": "Andrew" }],
+  "compatibility": { "minimum": "14", "verified": "14.371" },
+  "relationships": {
+    "systems": [{ "id": "dnd5e", "type": "system", "compatibility": { "minimum": "6.0.0", "verified": "6.1.2" } }]
+  },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/alchemy.css"],
+  "url": "https://github.com/stormthirst-ctrl/simple-alchemy-5e",
+  "manifest": "https://github.com/stormthirst-ctrl/simple-alchemy-5e/releases/latest/download/module.json",
+  "download": "https://github.com/stormthirst-ctrl/simple-alchemy-5e/releases/latest/download/module.zip",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "LICENSE"
+}
