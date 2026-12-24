@@ -2,6 +2,7 @@
  * Simple Alchemy 5e: brew potions from the ingredients in a character's inventory.
  */
 import { ID } from "./items.js";
+import { registerArgon } from "./argon.js";
 import { brew, checkBrews } from "./brew.js";
 import { downloadTemplate, exportRecipes, importRecipes, loadImported, openImport, registerImport } from "./import.js";
 import { openAlchemy, watchChanges } from "./window.js";
@@ -34,11 +35,18 @@ Hooks.once("init", () => {
     name: "Potions take game time", type: Boolean, default: false,
     hint: "When on, a potion arrives once the world clock has moved on by its brewing time. When off, it arrives at once and the time is only shown."
   });
+  add("argonButton", {
+    name: "Brew button in Argon Combat HUD", type: Boolean, default: true, scope: "client", requiresReload: true,
+    config: !!game.modules.get("enhancedcombathud")?.active,
+    hint: "Adds a Brew button to the HUD for player characters, under the Harvest button if you use Simple Harvest."
+  });
   registerImport(refresh);
 
   // For macros:  game.modules.get("simple-alchemy-5e").api.openAlchemy()
   game.modules.get(ID).api = { openAlchemy, brew, openImport, importRecipes, exportRecipes, downloadTemplate };
 });
+
+Hooks.once("setup", registerArgon);
 
 Hooks.once("ready", () => { loadImported(); checkBrews(); });
 Hooks.on("updateWorldTime", () => checkBrews());

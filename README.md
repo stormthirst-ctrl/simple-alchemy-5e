@@ -52,6 +52,10 @@ By default, players only see recipes they hold the main ingredient for, so they 
 
 A GM doesn't need to be logged in, unless potions take game time.
 
+### With Argon - Combat HUD
+
+If you use **Argon - Combat HUD (DND5E)**, player characters also get a **Brew** button in the HUD. It opens the same window for the character shown there. With Simple Harvest 5e, it sits under the **Harvest** button. Argon is optional.
+
 ## Settings
 
 | Setting | Default |
@@ -62,6 +66,7 @@ A GM doesn't need to be logged in, unless potions take game time.
 | DCs by rarity | Blank, so brewing always works. Five numbers turn on a tool check, and a failure ruins the ingredients |
 | Charge the recipe's cost | On (the built-in recipes are free) |
 | Potions take game time | Off. When on, potions arrive as the world clock moves on, and the GM can finish one early |
+| Brew button in Argon Combat HUD | On (each player's own choice; only listed if Argon is active) |
 
 ## Adding recipes
 

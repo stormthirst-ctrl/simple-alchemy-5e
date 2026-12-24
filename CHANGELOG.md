@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- Brew button in Argon - Combat HUD, under the Harvest button if you use Simple Harvest 5e. Each player can turn it off.
+
 ## 1.0.0
 
 - First release.

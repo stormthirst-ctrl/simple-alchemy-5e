@@ -2,7 +2,7 @@
   "id": "simple-alchemy-5e",
   "title": "Simple Alchemy 5e",
   "description": "Players brew potions from the ingredients in their inventory. Uses tool proficiencies, brewing time and gold, and makes ready-to-drink items. Add your own recipes from a JSON file. Free, no dependencies.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "authors": [{ "name": "Andrew" }],
   "compatibility": { "minimum": "14", "verified": "14.371" },
   "relationships": {
