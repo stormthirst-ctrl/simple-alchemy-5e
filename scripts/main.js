@@ -5,6 +5,7 @@ import { ID } from "./items.js";
 import { registerArgon } from "./argon.js";
 import { brew, checkBrews } from "./brew.js";
 import { downloadTemplate, exportRecipes, importRecipes, loadImported, openImport, registerImport } from "./import.js";
+import { buildPack, registerPack } from "./pack.js";
 import { openAlchemy, watchChanges } from "./window.js";
 
 Hooks.once("init", () => {
@@ -41,9 +42,10 @@ Hooks.once("init", () => {
     hint: "Adds a Brew button to the HUD for player characters, under the Harvest button if you use Simple Harvest."
   });
   registerImport(refresh);
+  registerPack();
 
   // For macros:  game.modules.get("simple-alchemy-5e").api.openAlchemy()
-  game.modules.get(ID).api = { openAlchemy, brew, openImport, importRecipes, exportRecipes, downloadTemplate };
+  game.modules.get(ID).api = { openAlchemy, brew, openImport, importRecipes, exportRecipes, downloadTemplate, buildPack };
 });
 
 Hooks.once("setup", registerArgon);

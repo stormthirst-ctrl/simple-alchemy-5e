@@ -98,6 +98,15 @@ If you use **Argon - Combat HUD (DND5E)**, player characters also get a **Brew**
 - Imported recipes are saved in the world. Import the file again in each new world.
 - **Export all** saves every recipe in use to a file.
 
+## Selling potions in shops
+
+In the module settings, click **Create or update** next to **Potion compendium**. It makes a compendium called **Simple Alchemy Potions** with every potion on the recipe list, including the ones you imported, with prices and rarities.
+
+- With [Simple Shops 5e](https://github.com/stormthirst-ctrl/simple-shops-5e) 1.8.1 or later, tick the compendium under **Item sources** in the Shop Generator. You can also drag potions from it onto any shop.
+- Click the button again after importing recipes. Links from shops keep working.
+- An update replaces changes you made to its potions, but keeps items you added yourself.
+- The compendium belongs to the world, so make one in each world.
+
 ## For macro users
 
 ```js
@@ -105,6 +114,7 @@ const alchemy = game.modules.get("simple-alchemy-5e").api;
 alchemy.openAlchemy();                             // same as the button
 alchemy.openAlchemy(game.actors.getName("Bob"));   // for one character
 alchemy.openImport();                              // GM: the import window
+alchemy.buildPack();                               // GM: create or update the potion compendium
 ```
 
 ## Licence
