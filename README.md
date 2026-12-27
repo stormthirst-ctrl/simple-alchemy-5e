@@ -14,12 +14,14 @@ The built-in recipes use the parts from [Simple Harvest 5e](https://github.com/s
 
 ## Recommended: Loot the Monster
 
-If you want many more monster-part recipes, I recommend buying **Loot the Monster: A Hunter's Guide to Stripping the Dead** by Immersive Adventures.
+If you want many more monster-part recipes, I recommend buying **Loot the Monster: A Hunter's Guide to the Monster Manual** by Immersive Adventures.
 
 - [Loot the Monster on Kickstarter](https://www.kickstarter.com/projects/immersiveadventures/loot-the-monster-a-hunters-guide-to-the-monster-manual) (the book's official page)
 - [StoryForge](https://www.storyforgerpg.com), the publisher's site
 
-You can enter recipes from your own copy with a [JSON file](#adding-recipes). This module doesn't include anything from the book and isn't affiliated with its publisher. Please don't share files made from it.
+You can enter recipes from your own copy with a [JSON file](#adding-recipes). This module doesn't include anything from the book and isn't affiliated with its publisher.
+
+> **Copyright:** You're welcome to use *Loot the Monster: A Hunter's Guide to the Monster Manual* as a reference, but the copyright owners ask that their copyright be respected. Please use your own copy, and don't share the book or files made from it.
 
 ## Requirements
 

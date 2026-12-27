@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1
+
+- Corrected the title of *Loot the Monster: A Hunter's Guide to the Monster Manual*.
+- Added a note to the README, module description and import window asking that the book's copyright be respected.
+
 ## 1.2.0
 
 - **Create or update** button for a compendium of every potion on the recipe list, including imported ones, so shops can sell them.
